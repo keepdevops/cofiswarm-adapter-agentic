@@ -1,6 +1,7 @@
 package main
 
 import (
+	"github.com/keepdevops/cofiswarm-adapter-agentic/internal/xdgpath"
 	"context"
 	"flag"
 	"log"
@@ -19,7 +20,7 @@ func main() {
 	cfgPath := flag.String("config", "", "adapter yaml")
 	flag.Parse()
 	if *cfgPath == "" {
-		*cfgPath = "/etc/cofiswarm/adapter-agentic/adapter-agentic.yaml"
+		*cfgPath = xdgpath.Config("adapter-agentic", "adapter-agentic.yaml")
 		if v := os.Getenv("COFISWARM_ADAPTER_CONFIG"); v != "" {
 			*cfgPath = v
 		}
