@@ -1,7 +1,6 @@
 package main
 
 import (
-	"github.com/keepdevops/cofiswarm-adapter-agentic/internal/xdgpath"
 	"context"
 	"flag"
 	"log"
@@ -12,6 +11,7 @@ import (
 	"time"
 
 	"github.com/keepdevops/cofiswarm-adapter-agentic/internal/httpapi"
+	"github.com/keepdevops/cofiswarm-adapter-agentic/internal/xdgpath"
 )
 
 const adapterName = "agentic"
